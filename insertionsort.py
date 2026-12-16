@@ -1,3 +1,8 @@
+"""
+Insertion sort implementation to organize recipe recommendations by the number of missing ingredients, followed by cook time. Fewer missing ingredients and shorter times are prioritized.
+"""
+
+
 def insertion_sort_recipes(recipes, available_ingredients):
 
     # Calucute missing ingredient counts.

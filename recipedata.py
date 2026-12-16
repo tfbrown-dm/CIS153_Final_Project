@@ -1,6 +1,10 @@
 from recipe import Recipe
 from recipehashtable import RecipeHashTable
 
+"""
+Methods to load recipes and get ingrdient options.
+"""
+
 
 # Initialize hash table with preloaded recipes.
 def load_recipes():
@@ -96,6 +100,95 @@ def load_recipes():
         "and cover and simmer until the rice is tender and chicken is cooked.",
     )
     recipe_table.insert(chicken_and_rice.name, chicken_and_rice)
+
+    cheese_pizza = Recipe(
+        "Cheese Pizza",
+        ["pizza crust", "tomato sauce", "cheese"],
+        25,
+        "Spread tomato sauce over pizza crust, top with cheese, "
+        "and bake at 425F until the cheese has melted.",
+    )
+    recipe_table.insert(cheese_pizza.name, cheese_pizza)
+
+    beef_quesadilla = Recipe(
+        "Beef Quesadilla",
+        ["ground beef", "tortillas", "cheese"],
+        20,
+        "Brown ground beef, place beef and cheese between "
+        "tortillas, and cook in a skillet until golden brown.",
+    )
+    recipe_table.insert(beef_quesadilla.name, beef_quesadilla)
+
+    chicken_tacos = Recipe(
+        "Chicken Tacos",
+        ["chicken", "tortillas", "cheese", "lettuce"],
+        25,
+        "Cook and shred chicken, warm tortillas, and assemble "
+        "tacos with chicken, cheese and lettuce.",
+    )
+    recipe_table.insert(chicken_tacos.name, chicken_tacos)
+
+    buttered_pasta = Recipe(
+        "Buttered Pasta",
+        ["pasta", "butter"],
+        15,
+        "Cook pasta until tender, drain, and toss with " "butter until evenly coated.",
+    )
+    recipe_table.insert(buttered_pasta.name, buttered_pasta)
+
+    chicken_parmesan = Recipe(
+        "Chicken Parmesan",
+        ["chicken", "tomato sauce", "cheese", "pasta"],
+        45,
+        "Cook pasta and chicken. Top chicken with tomato sauce "
+        "and cheese, bake at 375F until cheese melts, and serve over pasta.",
+    )
+    recipe_table.insert(chicken_parmesan.name, chicken_parmesan)
+
+    beef_and_rice = Recipe(
+        "Beef and Rice",
+        ["ground beef", "rice", "soy sauce"],
+        25,
+        "Cook rice and brown ground beef in a skillet. "
+        "Combine with soy sauce and stir until heated through.",
+    )
+    recipe_table.insert(beef_and_rice.name, beef_and_rice)
+
+    broccoli_alfredo = Recipe(
+        "Broccoli Alfredo",
+        ["pasta", "broccoli", "alfredo sauce"],
+        25,
+        "Cook pasta and steam broccoli. Heat alfredo sauce "
+        "and combine with cooked pasta and broccoli.",
+    )
+    recipe_table.insert(broccoli_alfredo.name, broccoli_alfredo)
+
+    chicken_sandwich = Recipe(
+        "Chicken Sandwich",
+        ["chicken", "hamburger buns", "cheese", "lettuce"],
+        20,
+        "Cook chicken thoroughly in a skillet, top with cheese, "
+        "and serve on hamburger buns with lettuce.",
+    )
+    recipe_table.insert(chicken_sandwich.name, chicken_sandwich)
+
+    beef_burrito = Recipe(
+        "Beef Burrito",
+        ["ground beef", "tortillas", "rice", "cheese"],
+        30,
+        "Cook rice and brown ground beef. Place beef, rice "
+        "and cheese in warm tortillas and roll into burritos.",
+    )
+    recipe_table.insert(beef_burrito.name, beef_burrito)
+
+    cheesy_broccoli_rice = Recipe(
+        "Cheesy Broccoli Rice",
+        ["rice", "broccoli", "cheese", "chicken broth"],
+        30,
+        "Cook rice in chicken broth, steam broccoli, "
+        "and stir together with cheese until melted.",
+    )
+    recipe_table.insert(cheesy_broccoli_rice.name, cheesy_broccoli_rice)
 
     return recipe_table
 

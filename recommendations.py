@@ -2,6 +2,10 @@ from recipe import find_matching_recipes
 from insertionsort import insertion_sort_recipes
 from dinnerqueue import DinnerQueue
 
+"""
+Gets recipe recommendations based on available ingredients and max cook time. Combines full and partial matches, sorts reccomendations and adds them to queue.
+"""
+
 
 def get_recommendations(recipe_table, available_ingredients, max_cook_time):
 

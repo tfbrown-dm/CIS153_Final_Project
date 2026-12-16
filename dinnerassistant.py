@@ -37,8 +37,7 @@ class DinnerAssistant:
 
     def setup_window(self):
         self.root.title("Dinner Assistant")
-        # self.root.iconbitmap('') # Add icon to images folder
-        self.root.geometry("800x600")
+        self.root.geometry("800x800")
         self.root.config(bg=BACKGROUND_COLOR)
 
     def create_title(self):

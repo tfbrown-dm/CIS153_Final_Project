@@ -1,3 +1,8 @@
+"""
+Recipe class and methods to identify missing ingredients and determine full/partial matches.
+"""
+
+
 class Recipe:
     def __init__(self, name, ingredients, cook_time, instructions):
         self.name = name

@@ -1,3 +1,8 @@
+"""
+Hashtable implementation to store and get recipes using recipe name as the keys. Chaining with linked lists to handle collisions.
+"""
+
+
 class RecipeChainingHashTableItem:
     def __init__(self, item_key, item_value):
         self.key = item_key
@@ -6,7 +11,7 @@ class RecipeChainingHashTableItem:
 
 
 class RecipeHashTable:
-    def __init__(self, initial_capacity=11):
+    def __init__(self, initial_capacity=23):
         self.table = [None] * initial_capacity
 
     # Return non-negative hash value

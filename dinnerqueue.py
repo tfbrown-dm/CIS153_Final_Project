@@ -1,3 +1,8 @@
+"""
+Implements a FIFO to store and manage recipe recommendations. Allows users to view recipes in the order they were added to the queue.
+"""
+
+
 class DinnerQueue:
     def __init__(self):
         self.items = []
